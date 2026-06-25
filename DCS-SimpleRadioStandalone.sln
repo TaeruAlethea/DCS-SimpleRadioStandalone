@@ -41,6 +41,16 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		Scripts\DCS-SRS\Scripts\DCS-Plugin-Example\Readme.txt = Scripts\DCS-SRS\Scripts\DCS-Plugin-Example\Readme.txt
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client", "Client\Client\Client.csproj", "{9386C416-2B1C-486E-A94C-D2C753BF7798}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client.Android", "Client\Client.Android\Client.Android.csproj", "{04238475-E335-46A4-9DFF-AE7D7FBCFBB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client.Desktop", "Client\Client.Desktop\Client.Desktop.csproj", "{1FE9A99B-6FCC-4B1A-868A-C08FE58E2BAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client.iOS", "Client\Client.iOS\Client.iOS.csproj", "{2DD88438-3FF2-484A-8214-893A091FEB28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client.Browser", "Client\Client.Browser\Client.Browser.csproj", "{2DE828D5-56AC-4A5A-AA83-B5F4671ADE46}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -87,6 +97,26 @@ Global
 		{E1FF871E-F37A-4CB3-996C-91D9C6F6D7A4}.Debug|x64.Build.0 = Debug|x64
 		{E1FF871E-F37A-4CB3-996C-91D9C6F6D7A4}.Release|x64.ActiveCfg = Release|x64
 		{E1FF871E-F37A-4CB3-996C-91D9C6F6D7A4}.Release|x64.Build.0 = Release|x64
+		{9386C416-2B1C-486E-A94C-D2C753BF7798}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9386C416-2B1C-486E-A94C-D2C753BF7798}.Debug|x64.Build.0 = Debug|Any CPU
+		{9386C416-2B1C-486E-A94C-D2C753BF7798}.Release|x64.ActiveCfg = Release|Any CPU
+		{9386C416-2B1C-486E-A94C-D2C753BF7798}.Release|x64.Build.0 = Release|Any CPU
+		{04238475-E335-46A4-9DFF-AE7D7FBCFBB8}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{04238475-E335-46A4-9DFF-AE7D7FBCFBB8}.Debug|x64.Build.0 = Debug|Any CPU
+		{04238475-E335-46A4-9DFF-AE7D7FBCFBB8}.Release|x64.ActiveCfg = Release|Any CPU
+		{04238475-E335-46A4-9DFF-AE7D7FBCFBB8}.Release|x64.Build.0 = Release|Any CPU
+		{1FE9A99B-6FCC-4B1A-868A-C08FE58E2BAF}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1FE9A99B-6FCC-4B1A-868A-C08FE58E2BAF}.Debug|x64.Build.0 = Debug|Any CPU
+		{1FE9A99B-6FCC-4B1A-868A-C08FE58E2BAF}.Release|x64.ActiveCfg = Release|Any CPU
+		{1FE9A99B-6FCC-4B1A-868A-C08FE58E2BAF}.Release|x64.Build.0 = Release|Any CPU
+		{2DD88438-3FF2-484A-8214-893A091FEB28}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2DD88438-3FF2-484A-8214-893A091FEB28}.Debug|x64.Build.0 = Debug|Any CPU
+		{2DD88438-3FF2-484A-8214-893A091FEB28}.Release|x64.ActiveCfg = Release|Any CPU
+		{2DD88438-3FF2-484A-8214-893A091FEB28}.Release|x64.Build.0 = Release|Any CPU
+		{2DE828D5-56AC-4A5A-AA83-B5F4671ADE46}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2DE828D5-56AC-4A5A-AA83-B5F4671ADE46}.Debug|x64.Build.0 = Debug|Any CPU
+		{2DE828D5-56AC-4A5A-AA83-B5F4671ADE46}.Release|x64.ActiveCfg = Release|Any CPU
+		{2DE828D5-56AC-4A5A-AA83-B5F4671ADE46}.Release|x64.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
