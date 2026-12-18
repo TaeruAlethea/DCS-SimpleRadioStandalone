@@ -4,8 +4,5 @@
   </Project>
   <Project Path="Client.Browser/Client.Browser.csproj" />
   <Project Path="Client.Desktop/Client.Desktop.csproj" />
-  <Project Path="Client.iOS/Client.iOS.csproj">
-    <Deploy />
-  </Project>
   <Project Path="Client/Client.csproj" />
 </Solution>
