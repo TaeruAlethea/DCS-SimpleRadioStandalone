@@ -1,0 +1,502 @@
+[
+  {
+    "pname": "Avalonia",
+    "version": "12.0.5",
+    "hash": "sha256-MhGLnu0EQs9atRT2x48OXjPekzvYabwrqrjJ6lfEsiM="
+  },
+  {
+    "pname": "Avalonia.Android",
+    "version": "12.0.5",
+    "hash": "sha256-YsUl8yZ9Xo/film1+s/5AI1PH4JFGAKFpHjR+JAZMdc="
+  },
+  {
+    "pname": "Avalonia.Angle.Windows.Natives",
+    "version": "2.1.27548.20260419",
+    "hash": "sha256-dtZ5AQl+kXPRVe/EwrfSyOMSLywuBBUCjrDIhHijhvk="
+  },
+  {
+    "pname": "Avalonia.Browser",
+    "version": "12.0.5",
+    "hash": "sha256-p2juldY4EecyXb1FUVhJuqflAfzzdDz4iT0P2vA+Mrw="
+  },
+  {
+    "pname": "Avalonia.BuildServices",
+    "version": "11.3.2",
+    "hash": "sha256-6wx06tjSKWQOlX2czdp6Wh0nuwVapx5qf/s8Qj5we40="
+  },
+  {
+    "pname": "Avalonia.Desktop",
+    "version": "12.0.5",
+    "hash": "sha256-aMzT/G5gg8ME2xvUAOMQARoLaJObNGVFZHgZgnrY1Z4="
+  },
+  {
+    "pname": "Avalonia.Fonts.Inter",
+    "version": "12.0.5",
+    "hash": "sha256-EI82xrrDWcVGt5JX+2ZUWoRo4NNbYIyDUhRvM4fqrW4="
+  },
+  {
+    "pname": "Avalonia.FreeDesktop",
+    "version": "12.0.5",
+    "hash": "sha256-q6BDZAWLzUPuInvfboYDLLgt9jwhNIEs5mPhBs8gf80="
+  },
+  {
+    "pname": "Avalonia.FreeDesktop.AtSpi",
+    "version": "12.0.5",
+    "hash": "sha256-P8OSKS4vQh4yT6CW5mnsUl7GPQq8pItUs4AXWpURyHQ="
+  },
+  {
+    "pname": "Avalonia.HarfBuzz",
+    "version": "12.0.5",
+    "hash": "sha256-FgY6s431S2Kn7EQyeLQ4FzKcfZdcWsWUuhsreEplYPs="
+  },
+  {
+    "pname": "Avalonia.Native",
+    "version": "12.0.5",
+    "hash": "sha256-H+oYPkNghz8O5/Q00bcrJ5y6VF6Aup/Gex0f42QjMq4="
+  },
+  {
+    "pname": "Avalonia.Remote.Protocol",
+    "version": "12.0.5",
+    "hash": "sha256-THGXEokovVmcbngeRmSusuD/nvU9Bu2AGovrbhMpBck="
+  },
+  {
+    "pname": "Avalonia.Skia",
+    "version": "12.0.5",
+    "hash": "sha256-9npMqIgUqjaeQbk3hw2l0GJOVGbDGMRuy6HfWtUdaV0="
+  },
+  {
+    "pname": "Avalonia.Themes.Fluent",
+    "version": "12.0.5",
+    "hash": "sha256-M/ssgq3U+zs2rtQia3jiTgRBlMkffdpeFIsHHQchYGw="
+  },
+  {
+    "pname": "Avalonia.Win32",
+    "version": "12.0.5",
+    "hash": "sha256-Fgx1oL7BCh0V3Bl4YM6byFQ0n6Nv3uCOniRtcb4IvB4="
+  },
+  {
+    "pname": "Avalonia.X11",
+    "version": "12.0.5",
+    "hash": "sha256-TUkk7heC6eKCkxXyL2UsOA887Z+EeA7umEMwT+M9dcw="
+  },
+  {
+    "pname": "AvaloniaUI.DiagnosticsSupport",
+    "version": "2.2.3",
+    "hash": "sha256-JIFcmHnxVAreGaFJ7nK1RESg0zYINL6Zyc79k2QwFUk="
+  },
+  {
+    "pname": "CommunityToolkit.Mvvm",
+    "version": "8.4.0",
+    "hash": "sha256-a0D550q+ffreU9Z+kQPdzJYPNaj1UjgyPofLzUg02ZI="
+  },
+  {
+    "pname": "HarfBuzzSharp",
+    "version": "8.3.1.3",
+    "hash": "sha256-/+ZEhjpOs8B4tMPw3vDyuQqGGZHJEWvy3WaKMaDwmrU="
+  },
+  {
+    "pname": "HarfBuzzSharp.NativeAssets.Android",
+    "version": "8.3.1.3",
+    "hash": "sha256-By+tMAEehkkHEGjMcd3Kr+8C81CJnxn+WDue8ILT01w="
+  },
+  {
+    "pname": "HarfBuzzSharp.NativeAssets.Linux",
+    "version": "8.3.1.3",
+    "hash": "sha256-feWOna/8ncvmrq7CxnDczv1facV2poZV5R+OyCtocpU="
+  },
+  {
+    "pname": "HarfBuzzSharp.NativeAssets.macOS",
+    "version": "8.3.1.3",
+    "hash": "sha256-6WKsJ/jF9pHnaWcQvaezc5AV6flu3XsOxQs7i4BGYJs="
+  },
+  {
+    "pname": "HarfBuzzSharp.NativeAssets.WebAssembly",
+    "version": "8.3.1.3",
+    "hash": "sha256-arBiI82fXPjAqftqnG7Wc3BRzZ6+vKd7b58vQSWJVk0="
+  },
+  {
+    "pname": "HarfBuzzSharp.NativeAssets.Win32",
+    "version": "8.3.1.3",
+    "hash": "sha256-WNUQmLWVFSwBKT9x7UdhSz9T2FA7wibvwjuPew/3yUM="
+  },
+  {
+    "pname": "MicroCom.Runtime",
+    "version": "0.11.4",
+    "hash": "sha256-hd13T4Z9DsF1Sb56bS+SDpWjksJVzb4m/Kp37jaUhkU="
+  },
+  {
+    "pname": "Microsoft.Extensions.DependencyInjection.Abstractions",
+    "version": "8.0.0",
+    "hash": "sha256-75KzEGWjbRELczJpCiJub+ltNUMMbz5A/1KQU+5dgP8="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging.Abstractions",
+    "version": "8.0.0",
+    "hash": "sha256-Jmddjeg8U5S+iBTwRlVAVLeIHxc4yrrNgqVMOB7EjM4="
+  },
+  {
+    "pname": "Microsoft.IO.RecyclableMemoryStream",
+    "version": "3.0.1",
+    "hash": "sha256-unFg/5EcU/XKJbob4GtQC43Ydgi5VjeBGs7hfhj4EYo="
+  },
+  {
+    "pname": "Microsoft.NET.Sdk.WebAssembly.Pack",
+    "version": "10.0.9",
+    "hash": "sha256-EbwFde5LtJQ0Omuw7kazVCEfP6pqZwD8cAVcYDaA3Og="
+  },
+  {
+    "pname": "SkiaSharp",
+    "version": "3.119.4",
+    "hash": "sha256-4ypEnTGUXAudFp61vGduHj9YmqtpiI5J1wP9wcOEwXY="
+  },
+  {
+    "pname": "SkiaSharp.NativeAssets.Android",
+    "version": "3.119.4",
+    "hash": "sha256-i2qsal583HjDNx33sP0M2JTR6s09sE1H5AZcaN74/Eo="
+  },
+  {
+    "pname": "SkiaSharp.NativeAssets.Linux",
+    "version": "3.119.4",
+    "hash": "sha256-+uBVQFmxEH73iI5GwgvftUhAHvenpvc5GtT63HQy1Qo="
+  },
+  {
+    "pname": "SkiaSharp.NativeAssets.macOS",
+    "version": "3.119.4",
+    "hash": "sha256-9/L1Oc5bujN6pKjW6sJcr1jL3RLt8/Mt3MmClOcwzyw="
+  },
+  {
+    "pname": "SkiaSharp.NativeAssets.WebAssembly",
+    "version": "3.119.4",
+    "hash": "sha256-xLfsWBsFFpv5Qg79GIMi+5CM6YDfcg//oywNlB5Y3J0="
+  },
+  {
+    "pname": "SkiaSharp.NativeAssets.Win32",
+    "version": "3.119.4",
+    "hash": "sha256-WlaYsbTh/cn/6YaN9odNtfpp8hpN52unGgGlQum0M5E="
+  },
+  {
+    "pname": "Tmds.DBus.Protocol",
+    "version": "0.92.0",
+    "hash": "sha256-WZSB9eqSOIzsBfnpOJDIIopIhNxAH+UcZuD6W94PIN4="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Activity",
+    "version": "1.12.4.1",
+    "hash": "sha256-H2DKIx53gEXCM5fXq9pkxJanBR452hAcZ6HHtjyrIR0="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Annotation",
+    "version": "1.9.1.3",
+    "hash": "sha256-pOCx7JteCcPITfzHhRKaENqAhG6jEmkmT/Wtz7tZ+Mg="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Annotation",
+    "version": "1.9.1.7",
+    "hash": "sha256-tOvD+D+3YHU4yxiTrMI12bieVERbLxy1WjrKlh56rFI="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Annotation.Experimental",
+    "version": "1.5.1.3",
+    "hash": "sha256-0I3gGh64XneQiUVVKJMeU6n/267tBtsHQTHGD+WXYn4="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Annotation.Jvm",
+    "version": "1.9.1.3",
+    "hash": "sha256-crvcYUZ66Jc3wATq2xT6cnAmaikGnS2wZVOv9VR1/Hk="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Annotation.Jvm",
+    "version": "1.9.1.7",
+    "hash": "sha256-RQALX0/M0nnn2m3HbBSYWtTffylsk46u5rouFKwQb2A="
+  },
+  {
+    "pname": "Xamarin.AndroidX.AppCompat",
+    "version": "1.7.1.3",
+    "hash": "sha256-K4BntmJzOUBfdkVwDbjqmXM/9hsOXoaxCytYxl23yd8="
+  },
+  {
+    "pname": "Xamarin.AndroidX.AppCompat.AppCompatResources",
+    "version": "1.7.1.3",
+    "hash": "sha256-+x0Af9ugipPJRr+oDYWC8pGGqwtPhLXQH8IpDSmvWaI="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Arch.Core.Common",
+    "version": "2.2.0.20",
+    "hash": "sha256-W27r6v6CenROMsdSrFGVSTmIIzcFFBWJIbk30+E+HsE="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Arch.Core.Runtime",
+    "version": "2.2.0.20",
+    "hash": "sha256-w4J/tu47swDc07cXZCIUGfnZnihsbRDdeHv8ALXkCZ8="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Collection",
+    "version": "1.5.0.5",
+    "hash": "sha256-BB0hS9FFh48Prd/BDI/xtt0fPGN6H5jYluq1DCXK5z4="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Collection.Jvm",
+    "version": "1.5.0.5",
+    "hash": "sha256-k9DbgRoWXj9yIDgo6EO9uRZ8kGA5Ed0k2dh/RFP9wtA="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Compose.Runtime.Annotation",
+    "version": "1.10.4.1",
+    "hash": "sha256-TvfD1ougWVI0FGMimW5iSy28kxMlZcoGA6dYWGoP6OM="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Compose.Runtime.Annotation.Android",
+    "version": "1.10.4.1",
+    "hash": "sha256-Y9vOQgePNC40f4izvnw9SZ1DjmAryWk/lz5L1n6fNOg="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Concurrent.Futures",
+    "version": "1.3.0.3",
+    "hash": "sha256-PjVv1QgUyjGf3Qugi5uR/F7CU9/V6QtxtdWDkS7Ne4c="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Core",
+    "version": "1.17.0.2",
+    "hash": "sha256-Qe32HikOo7TCmUON2XVVSfg4F42nrEoSnWYM8yG+nGk="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Core.Core.Ktx",
+    "version": "1.17.0.2",
+    "hash": "sha256-yk4JVmND5PPqPTNqXyJNJobfSaHC91DDkj63ayK1lNM="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Core.SplashScreen",
+    "version": "1.0.1.15",
+    "hash": "sha256-qmAtjuBe0JnjKCEnCqj55i/2eJtVgTnywTc/yiGMUe8="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Core.ViewTree",
+    "version": "1.0.0.5",
+    "hash": "sha256-HJgBYcHSGhHHLgOMFlvreefjWZIdNrElL9p+D8fSIuk="
+  },
+  {
+    "pname": "Xamarin.AndroidX.CursorAdapter",
+    "version": "1.0.0.36",
+    "hash": "sha256-ddjAZS5TdwDwrslDcj95bbyixGtVR4aPDvRaY8btp2c="
+  },
+  {
+    "pname": "Xamarin.AndroidX.CustomView",
+    "version": "1.2.0.3",
+    "hash": "sha256-gfO+Wcdri4q6Z6mZaTHGjVXX00JdicruoDs6vrmVo2U="
+  },
+  {
+    "pname": "Xamarin.AndroidX.DrawerLayout",
+    "version": "1.2.0.20",
+    "hash": "sha256-RlGCUy2C1WESAGSBWyo1l7XaVo4T+aNogD1n/iNfOyI="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Emoji2",
+    "version": "1.6.0.2",
+    "hash": "sha256-hdHuTAZ0fBlpKy2fjm7FPK1G11jIj0aHi6rudSrBboM="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Emoji2.ViewsHelper",
+    "version": "1.6.0.2",
+    "hash": "sha256-2BgXXpUd1tG+dKTOYeUWQyFIMw+7VCfxaXzFsTOOarY="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Fragment",
+    "version": "1.8.9.2",
+    "hash": "sha256-oG5WHDIeEqtRDnC+F46Q5fY5aOb5leVtv/V7PJWyXYY="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Interpolator",
+    "version": "1.0.0.36",
+    "hash": "sha256-u9k2mqOkgCHC9wqu8/x4bY2FdrfnvReoTdc/pwvgNW0="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.Common",
+    "version": "2.10.0.2",
+    "hash": "sha256-o6AB/Mu1SttQa7riS7iCLO9SMGD3/xbwOWfuMkKW12U="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.Common.Jvm",
+    "version": "2.10.0.2",
+    "hash": "sha256-ejBMnNCl4ZpAWAj7t9byTxj3lsmU4Q+ozC25RyOU7IE="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.LiveData.Core",
+    "version": "2.10.0.2",
+    "hash": "sha256-2XYvqj2P4Brzq3gJVQG9aBQdNdZn2CGryfj8DhQd2Qg="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.Process",
+    "version": "2.10.0.2",
+    "hash": "sha256-VjIF/caEDnDPTFEBZBY7nprMCrcsDDL+cV2xiE12ar4="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.Runtime",
+    "version": "2.10.0.2",
+    "hash": "sha256-CGOkMoiotP8HtijSevHiVCsnGkG3AS/JamBQbCMUwJA="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.Runtime.Android",
+    "version": "2.10.0.2",
+    "hash": "sha256-4DP9SNsihbAWU6fWxW+MAjuwaGoXJxRoKuoekFCgzwk="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.ViewModel",
+    "version": "2.10.0.2",
+    "hash": "sha256-hfY4WzjKzp96lHxzn++x8Y4H3w9Txo+AVA2m0Hpl4W0="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.ViewModel.Android",
+    "version": "2.10.0.2",
+    "hash": "sha256-8Za6lAmEHoq2xUW79pKJCauWlDWTID1/8H1+L6YpIog="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.ViewModelSavedState",
+    "version": "2.10.0.2",
+    "hash": "sha256-yoS818IJMCLCreoOCnLZLFko5XVpGKcFD2QwB6WFqT0="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Lifecycle.ViewModelSavedState.Android",
+    "version": "2.10.0.2",
+    "hash": "sha256-M+4C6Y6DaeDvnGLHg1l90jhJppn81/zZQVnTkJieAvw="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Loader",
+    "version": "1.1.0.36",
+    "hash": "sha256-Q/ut9CHdF10traAEq23o1HNIJGx50sFpaMf/sg7TJgs="
+  },
+  {
+    "pname": "Xamarin.AndroidX.NavigationEvent",
+    "version": "1.0.2.1",
+    "hash": "sha256-U2UGTVJ0oA7rUSeVLSPE6qcdSkrUWry9omEE8x3Hk9s="
+  },
+  {
+    "pname": "Xamarin.AndroidX.NavigationEvent.Android",
+    "version": "1.0.2.1",
+    "hash": "sha256-up3yf5lC7nBspso6j984Fy92wLtcXnKZhQqd92ePMf4="
+  },
+  {
+    "pname": "Xamarin.AndroidX.ProfileInstaller.ProfileInstaller",
+    "version": "1.4.1.7",
+    "hash": "sha256-V+0acqp2iblYRn5Nez0t4eJ5oY/2/LaDIIVUJDDeFtU="
+  },
+  {
+    "pname": "Xamarin.AndroidX.ResourceInspection.Annotation",
+    "version": "1.0.1.24",
+    "hash": "sha256-FrEmKmqqHdUfFnARZwIhxBzk1ZgvryIoKBIFLsRspcE="
+  },
+  {
+    "pname": "Xamarin.AndroidX.SavedState",
+    "version": "1.4.0.2",
+    "hash": "sha256-nVbokVbc7BSvFHIzq1XZlc9eyAzNUodjbPAchXT+dZU="
+  },
+  {
+    "pname": "Xamarin.AndroidX.SavedState.SavedState.Android",
+    "version": "1.4.0.2",
+    "hash": "sha256-NH8vyiOjbrfO8iJ0EfB7zK/0cJ9oWN+hUdzG0ngpqVM="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Startup.StartupRuntime",
+    "version": "1.2.0.7",
+    "hash": "sha256-iJdzj0IDxv1cX+g+RtNINWr0uOd+ON8J42CKR/uUvn0="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Tracing.Tracing",
+    "version": "1.3.0.3",
+    "hash": "sha256-IWtmgxcUVaJyTszVDMD5lUPYLItzJhBVl9eb+7QrDms="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Tracing.Tracing.Android",
+    "version": "1.3.0.3",
+    "hash": "sha256-O1iy49ViP/cVnCVQpcmFrZlr2p/A+92korDg3HLIPb4="
+  },
+  {
+    "pname": "Xamarin.AndroidX.VectorDrawable",
+    "version": "1.2.0.10",
+    "hash": "sha256-Rtt/uXKi+rx8CL3ABEv0992thzqfTKiNY+Pr90j88rY="
+  },
+  {
+    "pname": "Xamarin.AndroidX.VectorDrawable.Animated",
+    "version": "1.2.0.10",
+    "hash": "sha256-n5TxXPu8OqSOaGdTU7x/s5KtwuP07Y2NChzpjjPLT14="
+  },
+  {
+    "pname": "Xamarin.AndroidX.VersionedParcelable",
+    "version": "1.2.1.5",
+    "hash": "sha256-KOhPniXw1EIN3gxk2l+RO080dskkhFujLcOUczZvtrg="
+  },
+  {
+    "pname": "Xamarin.AndroidX.ViewPager",
+    "version": "1.1.0.6",
+    "hash": "sha256-QsbzZQd0GSNQcKsmzxC+mYjOPtDHbMWUutaoEdxeDgI="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Window",
+    "version": "1.5.1.2",
+    "hash": "sha256-lCVSs9hFEotK/yFXjLl/kAEDNHdJ42E2A4t3dsababg="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Window.WindowCore",
+    "version": "1.5.1.2",
+    "hash": "sha256-L/Krfs5KHMUq57fnV/s9boWHJeYiD0ukQ6Nxq97qrmI="
+  },
+  {
+    "pname": "Xamarin.AndroidX.Window.WindowCore.Jvm",
+    "version": "1.5.1.2",
+    "hash": "sha256-ANlIqlx4aFZDs8VnNR5dw8OsOa0TRTg+tlY6rVHt8ZY="
+  },
+  {
+    "pname": "Xamarin.Google.Guava.ListenableFuture",
+    "version": "1.0.0.31",
+    "hash": "sha256-YdRyoFK1ysmxG3m6i3v2mk1l7RCPwQ2QzqkWhGLUm24="
+  },
+  {
+    "pname": "Xamarin.Jetbrains.Annotations",
+    "version": "26.0.2.1",
+    "hash": "sha256-COdveIpuqWkddguuHiGZcqB0XoSsfktHU/N4eZJOqJI="
+  },
+  {
+    "pname": "Xamarin.Jetbrains.Annotations",
+    "version": "26.1.0.1",
+    "hash": "sha256-pLL8ZGGtNB5o7HEVd0W+i6I1EHUT/wiDPcS1dKNYw/0="
+  },
+  {
+    "pname": "Xamarin.JSpecify",
+    "version": "1.0.0.6",
+    "hash": "sha256-0YlD9c8n9kwHh+SwMY3WtoWl6ZQtp1sPUCEZyNsiY+g="
+  },
+  {
+    "pname": "Xamarin.Kotlin.StdLib",
+    "version": "2.0.21.3",
+    "hash": "sha256-CfFCYxQGJKXxUO9UN0JcpAOrHd3GIJK6xK9E1wCK7Yk="
+  },
+  {
+    "pname": "Xamarin.Kotlin.StdLib",
+    "version": "2.3.10.1",
+    "hash": "sha256-t5IsoJ/OOvz39BlhAWagPkyRlz0Te0sG4qxQwiIH/4g="
+  },
+  {
+    "pname": "Xamarin.KotlinX.Coroutines.Android",
+    "version": "1.10.2.3",
+    "hash": "sha256-PtqX1NV9OOCoZWCcTu9Vg3CHdbbesnFiGaDIuWHVNng="
+  },
+  {
+    "pname": "Xamarin.KotlinX.Coroutines.Core",
+    "version": "1.10.2.3",
+    "hash": "sha256-nY51UONLUQr6Q72ZmY3WjnY6erQjMmXTW4oe4inc6NQ="
+  },
+  {
+    "pname": "Xamarin.KotlinX.Coroutines.Core.Jvm",
+    "version": "1.10.2.3",
+    "hash": "sha256-OU1YHWaWAEVYdkdMNCGr3eRMqHc5ACrmXILYY1bVIqE="
+  },
+  {
+    "pname": "Xamarin.KotlinX.Serialization.Core",
+    "version": "1.10.0.1",
+    "hash": "sha256-JpDUY/JUzDZP7tzWnzzKy9Qyf//iE4gB7kM7FiJyl40="
+  },
+  {
+    "pname": "Xamarin.KotlinX.Serialization.Core.Jvm",
+    "version": "1.10.0.1",
+    "hash": "sha256-+as/+6MVev/LIsU2MUMdZqZfvL4Ym730CrDWRmmT9+I="
+  }
+]
